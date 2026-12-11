@@ -20,7 +20,7 @@ window.PRODUCTS = {
     image: "images/A.svg",            // 店で撮った写真に差し替え → "images/A.jpg"
     price: "",                        // 【要確認】店頭の税込価格 例: "¥3,000 (tax incl.)"
     catchcopy:
-      "Matcha from Uji, Kyoto — Japan's most famous matcha region. Smooth, bright green and well balanced. A big 100 g pack for people who drink matcha every day.",
+      "Matcha from Uji, Kyoto — the most famous matcha region in Japan. Bright green, smooth and well balanced, with only a little bitterness. A big 100 g pack, so it's the best value if you drink matcha often.",
     taste: [
       { label: "Richness", value: 4 },
       { label: "Bitterness", value: 2 },
@@ -29,17 +29,17 @@ window.PRODUCTS = {
     quickBrew: { leaves: "2 g (1 tsp)", water: "70 ml", tempC: 80, time: "Whisk 15 sec" },
     servings: {
       headline: "About 50 cups",
-      detail: "One 100 g pack makes about 50 cups of matcha (2 g per cup). As a latte, about 30–50 glasses."
+      detail: "One 100 g pack makes about 50 cups of matcha (2 g per cup). That's less than one month if you drink 2 cups a day."
     },
     steps: [
-      "Sift 1 teaspoon (2 g) of matcha into a bowl so there are no lumps.",
-      "Add 70 ml of hot water (about 80°C / 176°F — not boiling).",
-      "Whisk quickly in a \"W\" or \"M\" shape for about 15 seconds until it gets foamy.",
-      "For a latte: make the matcha the same way, then add 150 ml of warm or cold milk."
+      "Sift 1 level teaspoon (about 2 g) of matcha into a wide cup or bowl. Sifting stops lumps.",
+      "Boil water and let it cool a little, to about 80°C / 176°F. Pour 70 ml into the bowl.",
+      "Whisk fast in a \"W\" or \"M\" shape (not in circles) for about 15 seconds, until fine foam covers the top.",
+      "Drink it right away. For a latte: make the matcha the same way with only 30 ml of water, then add 150 ml of warm or cold milk."
     ],
-    noTeapot: "No bamboo whisk? A small milk frother or shaking in a sealed bottle also works. If you want no tools at all, try the easy-mix matcha below.",
-    goodFor: ["Matcha every day", "Matcha latte", "Baking"],
-    storage: "After opening, keep sealed in the fridge and use within 1 month. Matcha loses its color and aroma quickly.",
+    noTeapot: "No bamboo whisk? A small electric milk frother works well. Or shake matcha and water in a sealed bottle. If you want no tools at all, see the easy-mix matcha below.",
+    goodFor: ["Daily matcha", "Matcha latte", "Baking & desserts"],
+    storage: "After opening, close tightly and keep in the fridge. Use within about 1 month — matcha loses its color and aroma quickly.",
     staffPhrase: "この商品をください：宇治抹茶 100g",
     next: [
       { kind: "bitter", label: "Too bitter", sub: "Hojicha", to: "E", why: "Roasted tea — smooth, with almost no bitterness." },
@@ -53,11 +53,11 @@ window.PRODUCTS = {
   B: {
     name: "Organic Matcha \"Suruga no Mukashi\" 20g",
     nameJa: "有機抹茶 駿河の昔 20g",
-    category: "Organic matcha",
+    category: "Organic matcha (JAS certified)",
     image: "images/B.svg",
     price: "",                        // 【要確認】店頭の税込価格
     catchcopy:
-      "Organic matcha from Fujieda, Shizuoka (JAS organic certified). Grown without chemical pesticides or fertilizers. Mild and sweet with a lovely aroma. Comes in a small tin — perfect as a gift.",
+      "Certified organic matcha from Fujieda, in the mountains of Shizuoka. Grown without chemical pesticides or fertilizers. Gentle and slightly sweet, with a soft aroma. It comes in a small, pretty tin — a great souvenir or gift.",
     taste: [
       { label: "Richness", value: 3 },
       { label: "Bitterness", value: 2 },
@@ -66,17 +66,17 @@ window.PRODUCTS = {
     quickBrew: { leaves: "2 g (1 tsp)", water: "70 ml", tempC: 80, time: "Whisk 15 sec" },
     servings: {
       headline: "About 10 cups",
-      detail: "One 20 g tin makes about 10 cups of matcha (2 g per cup). A good size to try matcha or to give as a souvenir."
+      detail: "One 20 g tin makes about 10 cups of matcha (2 g per cup). A good size for trying matcha for the first time."
     },
     steps: [
-      "Sift 1 teaspoon (2 g) of matcha into a bowl.",
-      "Add 70 ml of hot water (about 80°C / 176°F).",
-      "Whisk quickly in a \"W\" shape for about 15 seconds until foamy.",
+      "Sift 1 level teaspoon (about 2 g) of matcha into a wide cup or bowl.",
+      "Pour 70 ml of hot water, cooled to about 80°C / 176°F.",
+      "Whisk fast in a \"W\" shape for about 15 seconds until foamy.",
       "Enjoy it as it is, or add milk for a latte."
     ],
-    noTeapot: "No bamboo whisk? A small milk frother works too.",
-    goodFor: ["Gift / souvenir", "Organic lovers", "First time trying matcha"],
-    storage: "Best before: 12 months from production. After opening, keep sealed in the fridge and use soon.",
+    noTeapot: "No bamboo whisk? A small milk frother works too. Keep the tin after you finish — many people reuse it.",
+    goodFor: ["Souvenir / gift", "Organic food lovers", "First time trying matcha"],
+    storage: "Best before: 12 months from production (date printed on the tin). After opening, keep it closed in the fridge and use soon.",
     staffPhrase: "この商品をください：有機抹茶 駿河の昔 20g",
     next: [
       { kind: "bitter", label: "Too bitter", sub: "Hojicha", to: "E", why: "Roasted tea — smooth, with almost no bitterness." },
@@ -89,30 +89,30 @@ window.PRODUCTS = {
   C: {
     name: "Tsujiri Easy-Mix Matcha 30g",
     nameJa: "辻利 さらっととける抹茶（袋）30g",
-    category: "Instant matcha (unsweetened)",
+    category: "Instant matcha (no sugar)",
     image: "images/C.svg",
     price: "",                        // 【要確認】店頭の税込価格
     catchcopy:
-      "Granulated matcha that mixes right into cold water or milk — no lumps, no whisk. No sugar added, so you can use it for drinks, baking or cooking.",
+      "Matcha by Tsujiri, a Uji tea house founded in 1860. It comes as fine granules that dissolve in cold water or milk — no lumps, no whisk. Only matcha and dietary fiber, no sugar, so you can also use it for baking and cooking.",
     taste: [
       { label: "Richness", value: 3 },
       { label: "Bitterness", value: 2 },
       { label: "Sweetness", value: 0 }
     ],
-    quickBrew: { leaves: "1–2 tsp", water: "150 ml", tempC: 0, time: "Stir 10 sec" },  // 【要確認】袋の表示に合わせる
+    quickBrew: { leaves: "1 tsp (2 g)", water: "150 ml", tempC: 0, time: "Stir 10 sec" },  // 【要確認】袋裏の使用量
     servings: {
-      headline: "About 15 cups",                                                     // 【要確認】
-      detail: "One 30 g bag makes about 15 drinks (about 2 g each). Use more for a stronger taste."
+      headline: "About 15 drinks",                                                   // 【要確認】30g ÷ 1杯の量
+      detail: "One 30 g bag makes about 15 drinks (about 2 g each). Add more if you like it stronger."
     },
     steps: [
-      "Put 1–2 teaspoons into a glass or a bottle.",
-      "Add 150 ml of water or milk — cold or hot are both OK.",
-      "Stir or shake for a few seconds. Done!",
-      "Add sugar or honey if you like it sweet. Also great in pancakes, cookies or ice cream."
+      "Put 1 teaspoon into a glass, a mug or a water bottle.",
+      "Add 150 ml of water or milk. Cold or hot — both are fine.",
+      "Stir or shake for about 10 seconds. That's it!",
+      "Want it sweet? Add sugar or honey. You can also mix it into pancakes, cookies, yogurt or ice cream."
     ],
-    noTeapot: "No tools needed. Works even in a water bottle.",
+    noTeapot: "No tools needed at all. Good for hotel rooms and while traveling.",
     goodFor: ["Iced matcha latte", "Baking & cooking", "Travelers (no tools)"],
-    storage: "Close the zipper tightly after opening and keep away from heat and moisture.",
+    storage: "Close the zipper tightly after opening. Keep away from heat, light and moisture.",
     staffPhrase: "この商品をください：辻利 さらっととける抹茶",
     next: [
       { kind: "bitter", label: "Too bitter", sub: "Hojicha", to: "E", why: "Roasted tea — smooth, with almost no bitterness." },
@@ -130,26 +130,26 @@ window.PRODUCTS = {
     image: "images/D.svg",
     price: "",                        // 【要確認】店頭の税込価格
     catchcopy:
-      "JAS organic green tea from the first harvest of the year, grown in the hills of Shizuoka. Just put a bag in your cup — the easiest way to enjoy Japanese tea.",
+      "Certified organic green tea (sencha) from Shizuoka, made only from the first harvest of the year — the most flavorful leaves. Fresh, grassy taste with a little bitterness. Just put a bag in your cup.",
     taste: [
       { label: "Richness", value: 3 },
       { label: "Bitterness", value: 3 },
       { label: "Caffeine", value: 3 }
     ],
-    quickBrew: { leaves: "1 bag (3 g)", water: "150–200 ml", tempC: 90, time: "1–2 min" },  // 【要確認】袋裏の淹れ方
+    quickBrew: { leaves: "1 bag", water: "150 ml", tempC: 80, time: "1 min" },  // 【要確認】袋裏の淹れ方
     servings: {
-      headline: "15 bags = 15+ cups",
-      detail: "Each bag makes 1 cup. You can use the same bag a second time for a lighter cup."
+      headline: "15 bags = 15–30 cups",
+      detail: "One bag makes one cup. You can use the same bag a second time for a lighter cup."
     },
     steps: [
-      "Put 1 tea bag in a cup.",
-      "Pour 150–200 ml of hot water (about 90°C / 194°F).",
-      "Wait 1–2 minutes, moving the bag gently.",
-      "Take the bag out and enjoy. Also good as cold-brew: 1 bag in 500 ml cold water, 1–2 hours in the fridge."
+      "Boil water and let it cool for 1–2 minutes (about 80°C / 176°F). Too hot water makes green tea bitter.",
+      "Put 1 tea bag in a cup and pour 150 ml of the water.",
+      "Wait about 1 minute. Move the bag gently up and down, then take it out.",
+      "Cold brew: put 1 bag in 500 ml of cold water and leave it in the fridge for 1–2 hours."
     ],
-    noTeapot: "No teapot needed — a mug is enough. Easy in a hotel room, too.",
-    goodFor: ["Hotel room / office", "Everyday tea", "Organic lovers"],
-    storage: "Best before: 12 months from production. Keep sealed, away from light and heat.",
+    noTeapot: "No teapot needed — a mug is enough. Easy to make in a hotel room.",
+    goodFor: ["Hotel room / office", "Everyday tea", "Organic food lovers"],
+    storage: "Best before: 12 months from production. Keep sealed, away from light, heat and moisture.",
     staffPhrase: "この商品をください：有機緑茶ティーバッグ",
     next: [
       { kind: "bitter", label: "Too bitter", sub: "Hojicha", to: "E", why: "Roasted tea — smooth, with almost no bitterness." },
@@ -160,34 +160,35 @@ window.PRODUCTS = {
   },
 
   /* ---------- E：富士の一滴 ほうじ茶 ---------- */
-  /* 写真・内容量・淹れ方が未確認。パッケージを見て全部埋めてください */
+  /* 【仮】一般的なほうじ茶（茶葉100g）として作成。パッケージを確認したら
+     内容量・杯数・淹れ方・price を実物に合わせて直してください */
   E: {
     name: "Hojicha (Roasted Green Tea) \"Fuji no Itteki\"",
     nameJa: "富士の一滴 ほうじ茶",
     category: "Roasted green tea",
     image: "images/E.svg",
-    price: "",                        // 【要確認】
+    price: "",                        // 【要確認】店頭の税込価格
     catchcopy:
-      "Green tea roasted until brown. Toasty aroma, smooth and almost no bitterness. Lower in caffeine than green tea, so it's nice in the evening.",
+      "Green tea roasted over high heat until it turns brown. Toasty, nutty aroma and a smooth taste with almost no bitterness. Lower in caffeine than green tea, so it's popular after meals and in the evening.",
     taste: [
       { label: "Richness", value: 2 },
       { label: "Bitterness", value: 1 },
       { label: "Caffeine", value: 1 }
     ],
-    quickBrew: { leaves: "5 g (2 tsp)", water: "200 ml", tempC: 100, time: "30 sec" },   // 【要確認】
+    quickBrew: { leaves: "3 g (2 tsp)", water: "150 ml", tempC: 95, time: "30 sec" },  // 【仮】一般的な淹れ方
     servings: {
-      headline: "About ?? cups",                                                       // 【要確認】内容量 ÷ 1杯の量
-      detail: "【要確認】Check the weight on the package and write how many cups it makes."
+      headline: "About 30 cups",                                                     // 【仮】100g ÷ 3g
+      detail: "A 100 g bag makes about 30 cups (150 ml each). Roasted leaves are light and fluffy, so use heaped teaspoons."
     },
     steps: [
-      "Use freshly boiled water — hot water brings out the roasted aroma.",
-      "Put 2 teaspoons of leaves in a teapot (or a mug with a strainer).",
-      "Pour the water and wait about 30 seconds.",
-      "Pour into cups. Also nice with milk as a \"hojicha latte\"."
+      "Use freshly boiled water (about 95°C / 203°F). Very hot water brings out the roasted aroma — no need to cool it.",
+      "Put 2 heaped teaspoons (about 3 g) of leaves into a teapot, or a mug with a strainer.",
+      "Pour 150 ml of the water and wait only about 30 seconds.",
+      "Pour every last drop into the cup. You can brew the same leaves once more."
     ],
-    noTeapot: "No teapot? A mug and a small strainer works fine.",
-    goodFor: ["Evening tea", "People who dislike bitterness", "Hojicha latte"],
-    storage: "Keep sealed, away from light and heat.",
+    noTeapot: "No teapot? A mug and a small strainer works fine. Try it with warm milk and a little sugar for a \"hojicha latte\", or cold-brewed in the fridge in summer.",
+    goodFor: ["After meals / evening", "People who dislike bitterness", "Hojicha latte"],
+    storage: "Keep sealed, away from light, heat and moisture. Best within 1 month after opening, while the aroma is strong.",
     staffPhrase: "この商品をください：富士の一滴 ほうじ茶",
     next: [
       { kind: "plain", label: "Too plain / want a fresh taste", sub: "Green tea bags", to: "D", why: "Fresh, grassy green tea — the classic Japanese taste." },
