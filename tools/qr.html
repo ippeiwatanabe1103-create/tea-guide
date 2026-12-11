@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>値札用QRシール作成（スタッフ用）</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <style>
+    body { font-family: -apple-system, "Hiragino Sans", "Noto Sans JP", sans-serif; margin: 24px; color: #222; }
+    .ctrl { max-width: 640px; margin-bottom: 20px; line-height: 1.7; }
+    .ctrl input[type=text] { width: 100%; padding: 8px; font-size: 15px; box-sizing: border-box; }
+    .ctrl button { padding: 8px 20px; font-size: 15px; margin-top: 8px; }
+    .sheet { display: flex; flex-wrap: wrap; gap: 4mm; }
+    /* ラベル1枚。--qr の値（mm）で印刷サイズが決まる */
+    .tag {
+      width: calc(var(--qr) + 6mm); border: 0.3mm dashed #aaa; padding: 2mm 3mm 2mm;
+      text-align: center; box-sizing: border-box; break-inside: avoid;
+    }
+    .tag .en { font: 700 calc(var(--qr) * 0.11) / 1.2 sans-serif; margin: 0 0 1mm; }
+    .tag .qr canvas, .tag .qr img { width: var(--qr) !important; height: var(--qr) !important; display: block; margin: 0 auto; }
+    .tag .ja { font-size: 2.2mm; color: #666; margin: 1mm 0 0; }
+    @media print {
+      .ctrl { display: none; }
+      body { margin: 8mm; }
+      @page { size: A4; margin: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="ctrl">
+    <h1>値札の横に貼るQRシール</h1>
+    <ol>
+      <li>公開したサイトのURL（GitHub Pages の https://〜/tea-guide/ ）を入れる<br>
+        <small>※ パソコンの中のファイル（C:/Users/…）のURLは、お客さんのスマホから開けないので使えません</small></li>
+      <li>サイズと枚数を選んで「作成」</li>
+      <li>Ctrl+P で印刷 →「倍率：100%（実際のサイズ）」にして印刷 → 点線で切って値札の横に貼る</li>
+      <li>貼ったら、自分のスマホで全部読み取って正しい商品が開くか確認</li>
+    </ol>
+    <input type="text" id="base" placeholder="https://yourname.github.io/tea-guide/"><br>
+    QRの大きさ：
+    <select id="size">
+      <option value="20">20mm（値札の横・最小）</option>
+      <option value="25" selected>25mm（おすすめ）</option>
+      <option value="35">35mm（棚の目立つ所）</option>
+    </select>
+    &nbsp; 1商品あたり
+    <select id="copies"><option>1</option><option selected>2</option><option>4</option></select> 枚
+    <br><button id="make">作成</button>
+  </div>
+  <div class="sheet" id="sheet"></div>
+
+  <script src="../js/products.js"></script>
+  <script>
+    var input = document.getElementById("base");
+    var guess = location.href.replace(/tools\/qr\.html.*$/, "");
+    if (/^https:/.test(guess)) input.value = guess;
+
+    document.getElementById("make").onclick = function () {
+      var base = input.value.trim();
+      if (!/^https?:\/\//.test(base)) { alert("公開したサイトのURL（https://〜）を入れてください"); return; }
+      if (!/\/$/.test(base)) base += "/";
+      var size = document.getElementById("size").value;
+      var copies = +document.getElementById("copies").value;
+      var sheet = document.getElementById("sheet");
+      sheet.innerHTML = "";
+      sheet.style.setProperty("--qr", size + "mm");
+
+      (window.PRODUCT_ORDER || Object.keys(PRODUCTS)).forEach(function (k) {
+        var url = base + "?p=" + k + "&src=qr";
+        for (var i = 0; i < copies; i++) {
+          var tag = document.createElement("div");
+          tag.className = "tag";
+          tag.innerHTML = "<p class='en'>English guide<br>Scan me</p><div class='qr'></div>" +
+            "<p class='ja'>" + k + "：" + PRODUCTS[k].nameJa + "</p>";
+          sheet.appendChild(tag);
+          // 高解像度で作って、CSSでmm指定に縮小（印刷がきれいになる）
+          new QRCode(tag.querySelector(".qr"), { text: url, width: 300, height: 300, correctLevel: QRCode.CorrectLevel.M });
+        }
+      });
+    };
+  </script>
+</body>
+</html>
