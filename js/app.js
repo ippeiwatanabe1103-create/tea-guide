@@ -83,7 +83,7 @@
         '<div class="hero"><img src="' + esc(p.image) + '" alt="' + esc(p.name) + '"></div>' +
         '<p class="category">' + esc(p.category) + "</p>" +
         "<h1>" + esc(p.name) + "</h1>" +
-        '<p class="name-ja">' + esc(p.nameJa) + "</p>" +
+        '<p class="name-ja" translate="no">' + esc(p.nameJa) + "</p>" +
         (p.price ? '<p class="price">' + esc(p.price) + "</p>" : "") +
         '<p class="catch">' + esc(p.catchcopy) + "</p>" +
 
@@ -117,7 +117,7 @@
       '<div class="modal" id="staffModal" hidden>' +
         '<div class="modal-inner" role="dialog" aria-modal="true">' +
           '<p class="modal-hint">Please show this screen to the staff</p>' +
-          '<p class="modal-ja">' + esc(p.staffPhrase).replace("：", "<br>") + "</p>" +
+          '<p class="modal-ja" translate="no">' + esc(p.staffPhrase).replace("：", "<br>") + "</p>" +
           '<button type="button" class="close" id="closeModal">Close</button>' +
         "</div></div>" + footer();
 
