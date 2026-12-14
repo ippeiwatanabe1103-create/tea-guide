@@ -133,3 +133,17 @@ h2 { font-size: 15px; text-transform: uppercase; letter-spacing: .06em; color: v
 .reason-q { margin: 0; font-weight: 700; color: var(--accent-2); }
 .reason-a { margin: 4px 0 6px; }
 .reason-back { font-size: 14px; color: var(--muted); }
+
+/* 写真なしのとき */
+.no-hero { height: 8px; }
+.list-key {
+  width: 88px; height: 88px; flex: none; border-radius: 10px; background: var(--accent);
+  color: #fff; font-size: 13px; font-weight: 700; line-height: 1.25; text-align: center;
+  display: flex; align-items: center; justify-content: center; padding: 6px;
+}
+
+/* 試飲の案内 */
+.tasting { background: #eef4ea; border: 1px solid #c9dcbf; border-radius: var(--radius); padding: 12px 14px; margin: 14px 0 0; }
+.tasting-title { margin: 0; font-weight: 800; color: var(--accent); font-size: 18px; }
+.tasting-text { margin: 4px 0 10px; font-size: 15px; }
+.tasting-btn { border: 0; background: var(--accent); color: #fff; border-radius: 999px; padding: 8px 18px; font-size: 15px; font-weight: 700; }
