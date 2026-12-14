@@ -2,9 +2,9 @@
    サイト設定
    ========================================================= */
 window.SITE_CONFIG = {
-  shopName: "Your Shop Name",          // 店名（英語表記）
+  shopName: "",                        // 店名（英語表記）。空なら表示しない
   shopNameJa: "〇〇商店",               // 店名（日本語）
-  showSampleBanner: true,              // 「仮データ」表示。本番では false に
+  showSampleBanner: false,              // 「仮データ」表示。本番では false に
 
   analytics: {
     /* provider:
